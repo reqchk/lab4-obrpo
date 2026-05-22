@@ -55,9 +55,7 @@ void Stack::clear() {
 }
 
 void Stack::print() const {
-    if (isEmpty()){
-        throw "Стек пуст";
-    }
+    if (isEmpty()) return;
     Node* current = head;
     while (current){
         cout << current->data << " ";

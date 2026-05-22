@@ -2,30 +2,31 @@ class Stack:
     def __init__(self):
         self._items = []
 
-    def push(self, value):
-        """Добавляет элемент на вершину стека"""
-        self._items.append(value)
+    def push(self, val):
+        self._items.append(val)
 
-    def pop(self):
-        """Удаляет и возвращает верхний элемент"""
-        if self.is_empty():
-            raise IndexError("pop from empty stack")
-        return self._items.pop()
-
-    def top(self):
-        """Возвращает верхний элемент без удаления"""
-        if self.is_empty():
-            raise IndexError("top from empty stack")
-        return self._items[-1]
-
-    def is_empty(self):
-        """Проверяет, пуст ли стек"""
+    def isEmpty(self) -> bool:
         return len(self._items) == 0
 
-    def size(self):
-        """Возвращает количество элементов"""
+    def pop(self):
+        if self.isEmpty():
+            raise IndexError("Стек пуст")
+        self._items.pop()  
+
+    def top(self) -> int:
+        if self.isEmpty():
+            raise IndexError("Стек пуст")
+        return self._items[-1]
+
+    def size(self) -> int:
         return len(self._items)
 
     def clear(self):
-        """Очищает стек"""
         self._items.clear()
+
+    def print(self):
+        if self.isEmpty():
+            return
+        for i in reversed(self._items):
+            print(i, end=" ")
+        print()

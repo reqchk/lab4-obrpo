@@ -36,7 +36,7 @@ void useStack(Stack &stack){
                     << "2. Удалить последний добавленный элемент\n"
                     << "3. Просмотреть вершину\n"
                     << "4. Вывести размер\n"
-                    << "5. Вывести список\n"
+                    << "5. Вывести список элементов\n"
                     << "6. Очистить\n"
                     << "0. Выход\n"; break;
                 default: cout << "Неверный ввод\n";
@@ -60,18 +60,20 @@ void useQueue(Queue &queue){
                 case '0': return;
                 case '1': cout << "Введите число: "; cin >> val; queue.push(val); break;
                 case '2': queue.pop(); break;
-                case '3': cout << "Вершина: " << queue.top() << endl; break;
-                case '4': queue.print(); break;
-                case '5': cout << "Размер: " << queue.size() << endl; break;
-                case '6': queue.clear(); break;
+                case '3': cout << "Элемент в начале: " << queue.front() << endl; break;
+                case '4': cout << "Элемент в конце: " << queue.back() << endl; break;
+                case '5': queue.print(); break;
+                case '6': cout << "Размер: " << queue.size() << endl; break;
+                case '7': queue.clear(); break;
                 case 'h':
                 cout << "\nКоманды для работы с очередью\n"
                     << "1. Добавить элемент\n"
                     << "2. Удалить первый элемент\n"
-                    << "3. Просмотреть вершину\n"
-                    << "4. Вывести список\n"
-                    << "5. Вывести размер\n"
-                    << "6. Очистить\n"
+                    << "3. Просмотреть элемент в начале\n"
+                    << "4. Просмотреть элемент в конце\n"
+                    << "5. Вывести список элементов\n"
+                    << "6. Вывести размер\n"
+                    << "7. Очистить\n"
                     << "0. Выход\n"; break;
                 default: cout << "Неверный ввод\n";
             };

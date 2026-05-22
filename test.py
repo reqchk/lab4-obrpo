@@ -1,42 +1,37 @@
 import pytest
 from stack import Stack
 
-def test_push_and_top():
+def test_BasicOperations():
     s = Stack()
-    s.push(10)
-    assert s.top() == 10
+    assert s.size() == 0
+    s.push(14)
+    s.push(22)
+    assert s.size() == 2
+    assert s.top() == 22
+    s.pop()
+    assert s.top() == 14
     assert s.size() == 1
 
-def test_pop():
+def test_Throws():
     s = Stack()
-    s.push(5)
-    s.push(7)
-    assert s.pop() == 7
-    assert s.pop() == 5
-    assert s.is_empty()
-
-def test_pop_empty():
-    s = Stack()
-    with pytest.raises(IndexError, match="pop from empty stack"):
+    with pytest.raises(IndexError, match="Стек пуст"):
         s.pop()
 
-def test_top_empty():
-    s = Stack()
-    with pytest.raises(IndexError, match="top from empty stack"):
+    with pytest.raises(IndexError, match="Стек пуст"):
         s.top()
 
-def test_clear():
+def test_Clear():
     s = Stack()
-    s.push(1)
-    s.push(2)
+    s.push(34)
     s.clear()
-    assert s.is_empty()
     assert s.size() == 0
-
-def test_size():
+    assert s.isEmpty() is True
+    
+def test_Print(capsys):
     s = Stack()
-    assert s.size() == 0
-    s.push(42)
-    assert s.size() == 1
-    s.pop()
-    assert s.size() == 0
+    s.push(199)
+    s.push(255)
+    s.print() 
+    
+    captured = capsys.readouterr()
+    assert captured.out == "199 255 \n"

@@ -33,6 +33,7 @@ bool Queue::isEmpty() const {
 }
 
 void Queue::print() const{
+    if (isEmpty()) return;
     Node* current = head;
     while (current) {
         cout << current->data << " ";
@@ -52,8 +53,18 @@ void Queue::pop(){
     if (isEmpty()) tail = nullptr;
 }
 
-int Queue::top() const {
+int Queue::front() const {
+    if (isEmpty()){
+        throw "Стек пуст";
+    }
     return head->data;
+}
+
+int Queue::back() const {
+    if (isEmpty()) {
+        throw "Стек пуст";
+    }
+    return tail->data;
 }
 
 int Queue::size() const{

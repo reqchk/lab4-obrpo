@@ -115,15 +115,12 @@ int BinaryTree::size() const {
 
 void BinaryTree::printTreeR(Node* node, int lev) const {
     if (!node) return;
-
-    printTreeR(node->right, lev + 1);// Печатаем правое поддерево 
-
+    printTreeR(node->right, lev + 1);
     for (int i = 0; i < lev; i++) {
         cout<< "    ";
     }
-
-    cout << node->data << endl;// Печатаем текущий узел
-    printTreeR(node->left, lev + 1);// Печатаем левое поддерево 
+    cout << node->data << endl;
+    printTreeR(node->left, lev + 1);
 }
 
 void BinaryTree::printTree() const {

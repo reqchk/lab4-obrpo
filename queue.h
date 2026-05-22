@@ -18,7 +18,8 @@ public:
     void push(int val);
     void pop();
     void print() const;
-    int top() const;
+    int front() const;
+    int back() const;
     int size() const;
     void clear();
     bool isEmpty() const;

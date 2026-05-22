@@ -1,0 +1,25 @@
+#ifndef QUEUE_H
+#define QUEUE_H
+
+class Queue {
+private:
+    struct Node {
+        int data;
+        Node* next;
+    };
+    Node* head;
+    Node* tail;
+    int count;
+public:
+    Queue();
+    ~Queue();
+    void push(int val);
+    void pop();
+    void print() const;
+    int top() const;
+    int size() const;
+    void clear();
+    bool isEmpty() const;
+};
+
+#endif

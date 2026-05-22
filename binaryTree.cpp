@@ -1,0 +1,126 @@
+#include "binaryTree.h"
+#include <iostream>
+
+using namespace std;
+
+BinaryTree::BinaryTree() {
+    root = nullptr;
+    count = 0;
+}
+
+BinaryTree::~BinaryTree() {
+    clear();
+}
+
+void BinaryTree::insertR(Node* &node, int val){
+    if (node == nullptr) {
+        node = new Node(val);
+        count++;
+        return;
+    }
+    if (val < node->data) {
+        insertR(node->left, val);
+    } else {
+        insertR(node->right, val);
+    }
+}
+
+void BinaryTree::insert(int val){
+    insertR(root, val);
+}
+
+void BinaryTree::inorderR(Node* node) const {
+    if (node != nullptr) {
+        inorderR(node->left);
+        std::cout << node->data << " ";
+        inorderR(node->right);
+    }
+}
+
+void BinaryTree::inorder() const {
+    inorderR(root);
+    cout << endl;
+}
+
+void BinaryTree::removeR(Node* &node, int val){
+    if (!node) return;
+
+    if (val < node->data) removeR(node->left, val);
+    else if (val > node->data) removeR(node->right, val);
+    else {
+        if (node->left == nullptr) {
+            Node* temp = node->right;
+            delete node;
+            node = temp; 
+            count--;
+        } 
+        else if (node->right == nullptr) {
+            Node* temp = node->left;
+            delete node;
+            node = temp; 
+            count--;
+        } 
+        else {
+            Node* minNode = node->right;
+            while (minNode->left) {
+                minNode = minNode->left;
+            }
+            node->data = minNode->data;
+            removeR(node->right, minNode->data);
+        }
+    }
+}
+
+void BinaryTree::remove(int val){
+    removeR(root, val);
+}
+
+bool BinaryTree::searchR(Node* node, int value) const {
+    if (node == nullptr) return false;
+    if (node->data == value) return true;
+    if (value < node->data) return searchR(node->left, value);
+    return searchR(node->right, value);
+}
+
+bool BinaryTree::search(int val) const{
+    return searchR(root, val);
+}
+
+void BinaryTree::clearR(Node* &node){
+    if (!node) return;
+    clearR(node->left);
+    clearR(node->right);
+    delete node;
+}
+
+void BinaryTree::clear(){
+    clearR(root);
+    root = nullptr; //точно надо? 
+    count = 0;
+}
+
+bool BinaryTree::isEmpty() const{
+    return count == 0;
+}
+
+int BinaryTree::size() const {
+    return count;
+}
+
+
+void BinaryTree::printTreeR(Node* node, int lev) const {
+    if (!node) return;
+
+    printTreeR(node->right, lev + 1);// Печатаем правое поддерево 
+
+    for (int i = 0; i < lev; i++) {
+        cout<< "    ";
+    }
+
+    cout << node->data << endl;// Печатаем текущий узел
+    printTreeR(node->left, lev + 1);// Печатаем левое поддерево 
+}
+
+void BinaryTree::printTree() const {
+    printTreeR(root, 0);
+}

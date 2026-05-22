@@ -1,6 +1,6 @@
 #define BOOST_TEST_MODULE DataStructuresTests
-#include <boost/test/included/unit_test.hpp> // Если линкуешь динамически, используй <boost/test/unit_test.hpp>
-
+#define BOOST_TEST_DYN_LINK                 // Обязательно добавьте этот макрос
+#include <boost/test/unit_test.hpp> 
 #include "stack.h"
 #include "queue.h"
 #include "binaryTree.h"

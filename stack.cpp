@@ -3,6 +3,10 @@
 
 using namespace std;
 
+Stack::Node::Node(int val) {
+    data = val;
+    next = nullptr;
+}
 Stack::Stack() {
     head = nullptr;
     count = 0;
@@ -13,16 +17,14 @@ Stack::~Stack(){
 }
 
 void Stack::push(int val){
-    Node* newNode = new Node;
-    newNode->data = val;
+    Node* newNode = new Node(val);
     newNode->next = head;
     head = newNode;
     count++;
 }
 
 bool Stack::isEmpty() const {
-    if (head == nullptr) return true;
-    else return false;
+    return head == nullptr;
 }
 
 void Stack::pop(){

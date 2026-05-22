@@ -3,6 +3,11 @@
 
 using namespace std;
 
+BinaryTree::Node::Node(int val) {
+    data = val;
+    left = right = nullptr;
+}
+
 BinaryTree::BinaryTree() {
     root = nullptr;
     count = 0;
@@ -13,7 +18,7 @@ BinaryTree::~BinaryTree() {
 }
 
 void BinaryTree::insertR(Node* &node, int val){
-    if (node == nullptr) {
+    if (!node) {
         node = new Node(val);
         count++;
         return;
@@ -30,9 +35,9 @@ void BinaryTree::insert(int val){
 }
 
 void BinaryTree::inorderR(Node* node) const {
-    if (node != nullptr) {
+    if (node) {
         inorderR(node->left);
-        std::cout << node->data << " ";
+        cout << node->data << " ";
         inorderR(node->right);
     }
 }
@@ -48,13 +53,13 @@ void BinaryTree::removeR(Node* &node, int val){
     if (val < node->data) removeR(node->left, val);
     else if (val > node->data) removeR(node->right, val);
     else {
-        if (node->left == nullptr) {
+        if (!node->left) {
             Node* temp = node->right;
             delete node;
             node = temp; 
             count--;
         } 
-        else if (node->right == nullptr) {
+        else if (!node->right) {
             Node* temp = node->left;
             delete node;
             node = temp; 
@@ -76,7 +81,7 @@ void BinaryTree::remove(int val){
 }
 
 bool BinaryTree::searchR(Node* node, int value) const {
-    if (node == nullptr) return false;
+    if (!node) return false;
     if (node->data == value) return true;
     if (value < node->data) return searchR(node->left, value);
     return searchR(node->right, value);
@@ -91,11 +96,11 @@ void BinaryTree::clearR(Node* &node){
     clearR(node->left);
     clearR(node->right);
     delete node;
+    node = nullptr;
 }
 
 void BinaryTree::clear(){
     clearR(root);
-    root = nullptr; //точно надо? 
     count = 0;
 }
 

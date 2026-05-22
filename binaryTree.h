@@ -7,10 +7,7 @@ private:
         int data;
         Node* left;
         Node* right;
-        Node(int val) {
-            data = val;
-            left = right = nullptr;
-        }
+        Node(int val);
     };
     Node* root;
     int count;

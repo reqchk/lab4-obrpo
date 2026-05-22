@@ -20,6 +20,6 @@ add_executable(tests
     binaryTree.cpp
 )
 
-target_link_libraries(run_tests Boost::unit_test_framework)
+target_link_libraries(tests Boost::unit_test_framework)
 
 add_test(NAME Tests COMMAND tests)

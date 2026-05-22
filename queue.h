@@ -6,10 +6,12 @@ private:
     struct Node {
         int data;
         Node* next;
+        Node(int val);
     };
     Node* head;
     Node* tail;
     int count;
+    
 public:
     Queue();
     ~Queue();

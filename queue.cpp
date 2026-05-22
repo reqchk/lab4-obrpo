@@ -3,6 +3,11 @@
 
 using namespace std;
 
+Queue::Node::Node(int val) {
+    data = val;
+    next = nullptr;
+}
+
 Queue::Queue() {
     head = tail = nullptr;
     count = 0;
@@ -13,12 +18,10 @@ Queue::~Queue() {
 }
 
 void Queue::push(int val){
-    Node* newNode = new Node;
+    Node* newNode = new Node(val);
     if (isEmpty()){
-        newNode->data = val;
         head = tail = newNode;
     } else {
-        newNode->data = val;
         tail->next = newNode;
         tail = newNode;
     }
@@ -26,8 +29,7 @@ void Queue::push(int val){
 }
 
 bool Queue::isEmpty() const {
-    if (head == nullptr) return true;
-    else return false;
+    return head == nullptr;
 }
 
 void Queue::print() const{
@@ -47,6 +49,7 @@ void Queue::pop(){
     head = head->next;
     delete temp;
     count--;
+    if (isEmpty()) tail = nullptr;
 }
 
 int Queue::top() const {

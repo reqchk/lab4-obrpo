@@ -6,6 +6,7 @@ private:
     struct Node {
         int data;
         Node* next;
+        Node(int val);
     };
     Node* head;
     int count;

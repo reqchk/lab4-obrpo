@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/tests.dir/link.d CMakeFiles/tests.dir/tests.cpp.o CMakeFiles/tests.dir/stack.cpp.o CMakeFiles/tests.dir/queue.cpp.o CMakeFiles/tests.dir/binaryTree.cpp.o -o tests  /usr/lib/libboost_unit_test_framework.so.1.91.0 /usr/lib/libboost_regex.so.1.91.0

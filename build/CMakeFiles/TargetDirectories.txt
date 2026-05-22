@@ -1,0 +1,5 @@
+/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles/myProject.dir
+/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles/tests.dir
+/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles/test.dir
+/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles/edit_cache.dir
+/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles/rebuild_cache.dir

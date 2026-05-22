@@ -29,9 +29,14 @@ def test_Clear():
     
 def test_Print(capsys):
     s = Stack()
+    s.print()
+
+    captured = capsys.readouterr()
+    assert captured.out == ""
+
     s.push(199)
     s.push(255)
     s.print() 
     
     captured = capsys.readouterr()
-    assert captured.out == "199 255 \n"
+    assert captured.out == "255 199 \n"

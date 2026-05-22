@@ -1,9 +1,12 @@
-#define BOOST_TEST_MODULE DataStructuresTests
+#define BOOST_TEST_MODULE StructuresTests
 #define BOOST_TEST_DYN_LINK               
 #include <boost/test/unit_test.hpp> 
 #include "stack.h"
 #include "queue.h"
 #include "binaryTree.h"
+#include <sstream>
+
+using namespace std;
 
 BOOST_AUTO_TEST_SUITE(StackTests)
 
@@ -44,24 +47,34 @@ BOOST_AUTO_TEST_CASE(BasicOperations) {
     q.push(10);
     q.push(20);
     BOOST_CHECK_EQUAL(q.size(), 2);
-    BOOST_CHECK_EQUAL(q.top(), 10); 
     q.pop();
-    BOOST_CHECK_EQUAL(q.top(), 20);
     BOOST_CHECK_EQUAL(q.size(), 1);
 }
 
 BOOST_AUTO_TEST_CASE(Throws) {
     Queue q;
     BOOST_CHECK_THROW(q.pop(), const char*);
-    BOOST_CHECK_THROW(q.top(), const char*);
-    BOOST_CHECK_NO_THROW(s.push(55));
+    BOOST_CHECK_THROW(q.front(), const char*);
+    BOOST_CHECK_THROW(q.back(), const char*);
+    BOOST_CHECK_NO_THROW(q.push(55));
+}
+
+BOOST_AUTO_TEST_CASE(FrontBack) {
+    Queue q;
+    q.push(12);
+    q.push(34);
+    q.push(1);
+    BOOST_CHECK_EQUAL(q.front(), 12);
+    BOOST_CHECK_EQUAL(q.back(), 1);
+    q.pop();
+    BOOST_CHECK_EQUAL(q.front(), 34);
 }
 
 BOOST_AUTO_TEST_CASE(Clear) {
     Queue q;
     q.push(76);
     q.clear();
-    BOOST_CHECK_EQUAL(s.size(), 0);
+    BOOST_CHECK_EQUAL(q.size(), 0);
 }
 
 BOOST_AUTO_TEST_SUITE_END()
@@ -80,17 +93,72 @@ BOOST_AUTO_TEST_CASE(InsertSearch) {
     BOOST_CHECK(!tree.search(100));
 }
 
-BOOST_AUTO_TEST_CASE(Remove) {
+BOOST_AUTO_TEST_CASE(RemoveTwoChildren) {
     BinaryTree tree;
-    tree.insert(11);
-    tree.insert(23);
-    tree.insert(36);
-    tree.remove(36);
-    BOOST_CHECK(!tree.search(36));
-    tree.remove(23);
-    BOOST_CHECK(!tree.search(23));
-    BOOST_CHECK(tree.search(11));
-    BOOST_CHECK_EQUAL(tree.size(), 1);
+    tree.insert(50);
+    tree.insert(30);
+    tree.insert(20);
+    tree.insert(40);
+    tree.insert(35);  // ← ДОБАВИТЬ ЭТО
+    
+    tree.remove(30); 
+    BOOST_CHECK(!tree.search(30));
+    BOOST_CHECK_EQUAL(tree.size(), 4);
+}
+
+BOOST_AUTO_TEST_CASE(RemoveRightChild) {
+    BinaryTree tree;
+    tree.insert(10);
+    tree.insert(20);
+    tree.insert(30);
+    
+    tree.remove(20);  
+    
+    BOOST_CHECK(!tree.search(20));
+    BOOST_CHECK(tree.search(30));
+    BOOST_CHECK_EQUAL(tree.size(), 2);
+}
+
+BOOST_AUTO_TEST_CASE(RemoveLeftChild) {
+    BinaryTree tree;
+    tree.insert(30);
+    tree.insert(20);
+    tree.insert(10);
+    
+    tree.remove(20);  
+    
+    BOOST_CHECK(!tree.search(20));
+    BOOST_CHECK(tree.search(10));
+    BOOST_CHECK_EQUAL(tree.size(), 2);
+}
+
+BOOST_AUTO_TEST_CASE(RemoveRoot) {
+    BinaryTree tree;
+    tree.insert(50);
+    tree.insert(30);
+    tree.insert(70);
+    
+    tree.remove(50);
+    
+    BOOST_CHECK(!tree.search(50));
+    BOOST_CHECK_EQUAL(tree.size(), 2);
+}
+
+BOOST_AUTO_TEST_CASE(InorderTraversal) {
+    BinaryTree tree;
+    tree.insert(50);
+    tree.insert(30);
+    tree.insert(70);
+    tree.insert(20);
+    tree.insert(40);
+    
+    stringstream buffer;
+    streambuf* old = cout.rdbuf(buffer.rdbuf());
+    
+    tree.inorder();  
+    
+    cout.rdbuf(old);
+    BOOST_CHECK_EQUAL(buffer.str(), "20 30 40 50 70 \n");
 }
 
 BOOST_AUTO_TEST_SUITE_END()

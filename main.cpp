@@ -13,7 +13,7 @@ void printMenu(){
          << "0. Выход\n";
 }
 
-void useStack(Stack &stack){
+void useStack(Stack &s){
     char choice; 
     int val;
     cout << "\nВведите 'h' для помощи\n";
@@ -24,12 +24,12 @@ void useStack(Stack &stack){
         try{
             switch (choice){
                 case '0': return;
-                case '1': cout << "Введите число: "; cin >> val; stack.push(val); break;
-                case '2': stack.pop(); break;
-                case '3': cout << "Вершина: " << stack.top() << endl; break;
-                case '4': cout << "Размер: " << stack.size() << endl; break;
-                case '5': stack.print(); break; 
-                case '6': stack.clear(); break;
+                case '1': cout << "Введите число: "; cin >> val; s.push(val); break;
+                case '2': s.pop(); break;
+                case '3': cout << "Вершина: " << s.top() << endl; break;
+                case '4': cout << "Размер: " << s.size() << endl; break;
+                case '5': s.print(); break; 
+                case '6': s.clear(); break;
                 case 'h': 
                 cout << "\nКоманды для работы со стеком:\n"
                     << "1. Добавить элемент\n"
@@ -47,7 +47,7 @@ void useStack(Stack &stack){
     }
 }
 
-void useQueue(Queue &queue){
+void useQueue(Queue &q){
     char choice; 
     int val;
     cout << "\nВведите 'h' для помощи\n";
@@ -58,13 +58,13 @@ void useQueue(Queue &queue){
         try {
             switch (choice){
                 case '0': return;
-                case '1': cout << "Введите число: "; cin >> val; queue.push(val); break;
-                case '2': queue.pop(); break;
-                case '3': cout << "Элемент в начале: " << queue.front() << endl; break;
-                case '4': cout << "Элемент в конце: " << queue.back() << endl; break;
-                case '5': queue.print(); break;
-                case '6': cout << "Размер: " << queue.size() << endl; break;
-                case '7': queue.clear(); break;
+                case '1': cout << "Введите число: "; cin >> val; q.push(val); break;
+                case '2': q.pop(); break;
+                case '3': cout << "Элемент в начале: " << q.front() << endl; break;
+                case '4': cout << "Элемент в конце: " << q.back() << endl; break;
+                case '5': q.print(); break;
+                case '6': cout << "Размер: " << q.size() << endl; break;
+                case '7': q.clear(); break;
                 case 'h':
                 cout << "\nКоманды для работы с очередью\n"
                     << "1. Добавить элемент\n"
@@ -83,7 +83,7 @@ void useQueue(Queue &queue){
     }
 }
 
-void useBinaryTree(BinaryTree &tree){
+void useBinaryTree(BinaryTree &t){
     char choice;
     int val;
     cout << "\nВведите 'h' для помощи\n";
@@ -94,13 +94,13 @@ void useBinaryTree(BinaryTree &tree){
         try {
             switch (choice){
                 case '0': return;
-                case '1': cout << "Введите число: "; cin >> val; tree.insert(val); break;
-                case '2': cout << "Введите число для удаления: "; cin >> val; tree.remove(val); break;
-                case '3': tree.inorder(); break;
-                case '4': tree.printTree(); break;
-                case '5': cout << "Введите число: "; cin >> val; cout << (tree.search(val)? "Элемент найден\n" : "Элемент не найден\n"); break;
-                case '6': cout << "Размер: " << tree.size() << endl; break;
-                case '7': tree.clear(); break;
+                case '1': cout << "Введите число: "; cin >> val; t.insert(val); break;
+                case '2': cout << "Введите число для удаления: "; cin >> val; t.remove(val); break;
+                case '3': t.inorder(); break;
+                case '4': t.printTree(); break;
+                case '5': cout << "Введите число: "; cin >> val; cout << (t.search(val)? "Элемент найден\n" : "Элемент не найден\n"); break;
+                case '6': cout << "Размер: " << t.size() << endl; break;
+                case '7': t.clear(); break;
                 case 'h':
                 cout << "\nКоманды для работы с бинарным деревом\n"
                     << "1. Добавить элемент\n"
@@ -121,9 +121,9 @@ void useBinaryTree(BinaryTree &tree){
 
 int main(){
     setlocale(LC_ALL,"ru_RU.UTF-8");
-    Stack stack;
-    Queue queue;
-    BinaryTree tree;
+    Stack s;
+    Queue q;
+    BinaryTree t;
     char choice;
     while (true) {
         printMenu();
@@ -132,9 +132,9 @@ int main(){
         cin.ignore(1000, '\n');
         switch(choice) {
             case '0': return 0;
-            case '1': useStack(stack); break;
-            case '2': useQueue(queue); break;
-            case '3': useBinaryTree(tree); break;
+            case '1': useStack(s); break;
+            case '2': useQueue(q); break;
+            case '3': useBinaryTree(t); break;
             default: cout << "Неверный ввод\n";
         }
     }

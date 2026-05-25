@@ -8,10 +8,10 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/alina/Рабочий стол/lab4-obrpo/binaryTree.cpp" "CMakeFiles/tests.dir/binaryTree.cpp.o" "gcc" "CMakeFiles/tests.dir/binaryTree.cpp.o.d"
-  "/home/alina/Рабочий стол/lab4-obrpo/queue.cpp" "CMakeFiles/tests.dir/queue.cpp.o" "gcc" "CMakeFiles/tests.dir/queue.cpp.o.d"
-  "/home/alina/Рабочий стол/lab4-obrpo/stack.cpp" "CMakeFiles/tests.dir/stack.cpp.o" "gcc" "CMakeFiles/tests.dir/stack.cpp.o.d"
-  "/home/alina/Рабочий стол/lab4-obrpo/tests.cpp" "CMakeFiles/tests.dir/tests.cpp.o" "gcc" "CMakeFiles/tests.dir/tests.cpp.o.d"
+  "/home/alina/Рабочий стол/lab4-obrpo/src/binaryTree.cpp" "CMakeFiles/tests.dir/src/binaryTree.cpp.o" "gcc" "CMakeFiles/tests.dir/src/binaryTree.cpp.o.d"
+  "/home/alina/Рабочий стол/lab4-obrpo/src/queue.cpp" "CMakeFiles/tests.dir/src/queue.cpp.o" "gcc" "CMakeFiles/tests.dir/src/queue.cpp.o.d"
+  "/home/alina/Рабочий стол/lab4-obrpo/src/stack.cpp" "CMakeFiles/tests.dir/src/stack.cpp.o" "gcc" "CMakeFiles/tests.dir/src/stack.cpp.o.d"
+  "/home/alina/Рабочий стол/lab4-obrpo/src/tests.cpp" "CMakeFiles/tests.dir/src/tests.cpp.o" "gcc" "CMakeFiles/tests.dir/src/tests.cpp.o.d"
   "" "tests" "gcc" "CMakeFiles/tests.dir/link.d"
   )
 

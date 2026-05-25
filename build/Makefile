@@ -152,134 +152,134 @@ tests/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/build
 .PHONY : tests/fast
 
-binaryTree.o: binaryTree.cpp.o
-.PHONY : binaryTree.o
+src/binaryTree.o: src/binaryTree.cpp.o
+.PHONY : src/binaryTree.o
 
 # target to build an object file
-binaryTree.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/binaryTree.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/binaryTree.cpp.o
-.PHONY : binaryTree.cpp.o
+src/binaryTree.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/src/binaryTree.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/src/binaryTree.cpp.o
+.PHONY : src/binaryTree.cpp.o
 
-binaryTree.i: binaryTree.cpp.i
-.PHONY : binaryTree.i
+src/binaryTree.i: src/binaryTree.cpp.i
+.PHONY : src/binaryTree.i
 
 # target to preprocess a source file
-binaryTree.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/binaryTree.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/binaryTree.cpp.i
-.PHONY : binaryTree.cpp.i
+src/binaryTree.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/src/binaryTree.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/src/binaryTree.cpp.i
+.PHONY : src/binaryTree.cpp.i
 
-binaryTree.s: binaryTree.cpp.s
-.PHONY : binaryTree.s
+src/binaryTree.s: src/binaryTree.cpp.s
+.PHONY : src/binaryTree.s
 
 # target to generate assembly for a file
-binaryTree.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/binaryTree.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/binaryTree.cpp.s
-.PHONY : binaryTree.cpp.s
+src/binaryTree.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/src/binaryTree.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/src/binaryTree.cpp.s
+.PHONY : src/binaryTree.cpp.s
 
-main.o: main.cpp.o
-.PHONY : main.o
+src/main.o: src/main.cpp.o
+.PHONY : src/main.o
 
 # target to build an object file
-main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/main.cpp.o
-.PHONY : main.cpp.o
+src/main.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/src/main.cpp.o
+.PHONY : src/main.cpp.o
 
-main.i: main.cpp.i
-.PHONY : main.i
+src/main.i: src/main.cpp.i
+.PHONY : src/main.i
 
 # target to preprocess a source file
-main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/main.cpp.i
-.PHONY : main.cpp.i
+src/main.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/src/main.cpp.i
+.PHONY : src/main.cpp.i
 
-main.s: main.cpp.s
-.PHONY : main.s
+src/main.s: src/main.cpp.s
+.PHONY : src/main.s
 
 # target to generate assembly for a file
-main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/main.cpp.s
-.PHONY : main.cpp.s
+src/main.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/src/main.cpp.s
+.PHONY : src/main.cpp.s
 
-queue.o: queue.cpp.o
-.PHONY : queue.o
+src/queue.o: src/queue.cpp.o
+.PHONY : src/queue.o
 
 # target to build an object file
-queue.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/queue.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/queue.cpp.o
-.PHONY : queue.cpp.o
+src/queue.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/src/queue.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/src/queue.cpp.o
+.PHONY : src/queue.cpp.o
 
-queue.i: queue.cpp.i
-.PHONY : queue.i
+src/queue.i: src/queue.cpp.i
+.PHONY : src/queue.i
 
 # target to preprocess a source file
-queue.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/queue.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/queue.cpp.i
-.PHONY : queue.cpp.i
+src/queue.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/src/queue.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/src/queue.cpp.i
+.PHONY : src/queue.cpp.i
 
-queue.s: queue.cpp.s
-.PHONY : queue.s
+src/queue.s: src/queue.cpp.s
+.PHONY : src/queue.s
 
 # target to generate assembly for a file
-queue.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/queue.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/queue.cpp.s
-.PHONY : queue.cpp.s
+src/queue.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/src/queue.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/src/queue.cpp.s
+.PHONY : src/queue.cpp.s
 
-stack.o: stack.cpp.o
-.PHONY : stack.o
+src/stack.o: src/stack.cpp.o
+.PHONY : src/stack.o
 
 # target to build an object file
-stack.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/stack.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/stack.cpp.o
-.PHONY : stack.cpp.o
+src/stack.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/src/stack.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/src/stack.cpp.o
+.PHONY : src/stack.cpp.o
 
-stack.i: stack.cpp.i
-.PHONY : stack.i
+src/stack.i: src/stack.cpp.i
+.PHONY : src/stack.i
 
 # target to preprocess a source file
-stack.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/stack.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/stack.cpp.i
-.PHONY : stack.cpp.i
+src/stack.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/src/stack.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/src/stack.cpp.i
+.PHONY : src/stack.cpp.i
 
-stack.s: stack.cpp.s
-.PHONY : stack.s
+src/stack.s: src/stack.cpp.s
+.PHONY : src/stack.s
 
 # target to generate assembly for a file
-stack.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/stack.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/stack.cpp.s
-.PHONY : stack.cpp.s
+src/stack.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/src/stack.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/src/stack.cpp.s
+.PHONY : src/stack.cpp.s
 
-tests.o: tests.cpp.o
-.PHONY : tests.o
+src/tests.o: src/tests.cpp.o
+.PHONY : src/tests.o
 
 # target to build an object file
-tests.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/tests.cpp.o
-.PHONY : tests.cpp.o
+src/tests.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/src/tests.cpp.o
+.PHONY : src/tests.cpp.o
 
-tests.i: tests.cpp.i
-.PHONY : tests.i
+src/tests.i: src/tests.cpp.i
+.PHONY : src/tests.i
 
 # target to preprocess a source file
-tests.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/tests.cpp.i
-.PHONY : tests.cpp.i
+src/tests.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/src/tests.cpp.i
+.PHONY : src/tests.cpp.i
 
-tests.s: tests.cpp.s
-.PHONY : tests.s
+src/tests.s: src/tests.cpp.s
+.PHONY : src/tests.s
 
 # target to generate assembly for a file
-tests.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/tests.cpp.s
-.PHONY : tests.cpp.s
+src/tests.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/src/tests.cpp.s
+.PHONY : src/tests.cpp.s
 
 # Help Target
 help:
@@ -292,21 +292,21 @@ help:
 	@echo "... test"
 	@echo "... myProject"
 	@echo "... tests"
-	@echo "... binaryTree.o"
-	@echo "... binaryTree.i"
-	@echo "... binaryTree.s"
-	@echo "... main.o"
-	@echo "... main.i"
-	@echo "... main.s"
-	@echo "... queue.o"
-	@echo "... queue.i"
-	@echo "... queue.s"
-	@echo "... stack.o"
-	@echo "... stack.i"
-	@echo "... stack.s"
-	@echo "... tests.o"
-	@echo "... tests.i"
-	@echo "... tests.s"
+	@echo "... src/binaryTree.o"
+	@echo "... src/binaryTree.i"
+	@echo "... src/binaryTree.s"
+	@echo "... src/main.o"
+	@echo "... src/main.i"
+	@echo "... src/main.s"
+	@echo "... src/queue.o"
+	@echo "... src/queue.i"
+	@echo "... src/queue.s"
+	@echo "... src/stack.o"
+	@echo "... src/stack.i"
+	@echo "... src/stack.s"
+	@echo "... src/tests.o"
+	@echo "... src/tests.i"
+	@echo "... src/tests.s"
 .PHONY : help
 
 

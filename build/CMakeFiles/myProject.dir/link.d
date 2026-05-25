@@ -2,10 +2,10 @@ myProject: \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o \
-  CMakeFiles/myProject.dir/main.cpp.o \
-  CMakeFiles/myProject.dir/stack.cpp.o \
-  CMakeFiles/myProject.dir/queue.cpp.o \
-  CMakeFiles/myProject.dir/binaryTree.cpp.o \
+  CMakeFiles/myProject.dir/src/main.cpp.o \
+  CMakeFiles/myProject.dir/src/stack.cpp.o \
+  CMakeFiles/myProject.dir/src/queue.cpp.o \
+  CMakeFiles/myProject.dir/src/binaryTree.cpp.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/libstdc++.so \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/libm.so \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/libm.so \
@@ -45,13 +45,13 @@ myProject: \
 
 /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o:
 
-CMakeFiles/myProject.dir/main.cpp.o:
+CMakeFiles/myProject.dir/src/main.cpp.o:
 
-CMakeFiles/myProject.dir/stack.cpp.o:
+CMakeFiles/myProject.dir/src/stack.cpp.o:
 
-CMakeFiles/myProject.dir/queue.cpp.o:
+CMakeFiles/myProject.dir/src/queue.cpp.o:
 
-CMakeFiles/myProject.dir/binaryTree.cpp.o:
+CMakeFiles/myProject.dir/src/binaryTree.cpp.o:
 
 /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/libstdc++.so:
 

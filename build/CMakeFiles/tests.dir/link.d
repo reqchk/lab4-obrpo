@@ -2,10 +2,10 @@ tests: \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/Scrt1.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o \
-  CMakeFiles/tests.dir/tests.cpp.o \
-  CMakeFiles/tests.dir/stack.cpp.o \
-  CMakeFiles/tests.dir/queue.cpp.o \
-  CMakeFiles/tests.dir/binaryTree.cpp.o \
+  CMakeFiles/tests.dir/src/tests.cpp.o \
+  CMakeFiles/tests.dir/src/stack.cpp.o \
+  CMakeFiles/tests.dir/src/queue.cpp.o \
+  CMakeFiles/tests.dir/src/binaryTree.cpp.o \
   /usr/lib/libboost_unit_test_framework.so.1.91.0 \
   /usr/lib/libboost_regex.so.1.91.0 \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/libstdc++.so \
@@ -53,13 +53,13 @@ tests: \
 
 /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o:
 
-CMakeFiles/tests.dir/tests.cpp.o:
+CMakeFiles/tests.dir/src/tests.cpp.o:
 
-CMakeFiles/tests.dir/stack.cpp.o:
+CMakeFiles/tests.dir/src/stack.cpp.o:
 
-CMakeFiles/tests.dir/queue.cpp.o:
+CMakeFiles/tests.dir/src/queue.cpp.o:
 
-CMakeFiles/tests.dir/binaryTree.cpp.o:
+CMakeFiles/tests.dir/src/binaryTree.cpp.o:
 
 /usr/lib/libboost_unit_test_framework.so.1.91.0:
 

@@ -1,1 +1,1 @@
-/usr/bin/c++ --coverage -g -O0 -g -Wl,--dependency-file=CMakeFiles/myProject.dir/link.d CMakeFiles/myProject.dir/main.cpp.o CMakeFiles/myProject.dir/stack.cpp.o CMakeFiles/myProject.dir/queue.cpp.o CMakeFiles/myProject.dir/binaryTree.cpp.o -o myProject
+/usr/bin/c++ --coverage -g -O0 -g -Wl,--dependency-file=CMakeFiles/myProject.dir/link.d CMakeFiles/myProject.dir/src/main.cpp.o CMakeFiles/myProject.dir/src/stack.cpp.o CMakeFiles/myProject.dir/src/queue.cpp.o CMakeFiles/myProject.dir/src/binaryTree.cpp.o -o myProject

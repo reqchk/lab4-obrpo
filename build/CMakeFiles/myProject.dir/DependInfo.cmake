@@ -8,10 +8,10 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/alina/Рабочий стол/lab4-obrpo/binaryTree.cpp" "CMakeFiles/myProject.dir/binaryTree.cpp.o" "gcc" "CMakeFiles/myProject.dir/binaryTree.cpp.o.d"
-  "/home/alina/Рабочий стол/lab4-obrpo/main.cpp" "CMakeFiles/myProject.dir/main.cpp.o" "gcc" "CMakeFiles/myProject.dir/main.cpp.o.d"
-  "/home/alina/Рабочий стол/lab4-obrpo/queue.cpp" "CMakeFiles/myProject.dir/queue.cpp.o" "gcc" "CMakeFiles/myProject.dir/queue.cpp.o.d"
-  "/home/alina/Рабочий стол/lab4-obrpo/stack.cpp" "CMakeFiles/myProject.dir/stack.cpp.o" "gcc" "CMakeFiles/myProject.dir/stack.cpp.o.d"
+  "/home/alina/Рабочий стол/lab4-obrpo/src/binaryTree.cpp" "CMakeFiles/myProject.dir/src/binaryTree.cpp.o" "gcc" "CMakeFiles/myProject.dir/src/binaryTree.cpp.o.d"
+  "/home/alina/Рабочий стол/lab4-obrpo/src/main.cpp" "CMakeFiles/myProject.dir/src/main.cpp.o" "gcc" "CMakeFiles/myProject.dir/src/main.cpp.o.d"
+  "/home/alina/Рабочий стол/lab4-obrpo/src/queue.cpp" "CMakeFiles/myProject.dir/src/queue.cpp.o" "gcc" "CMakeFiles/myProject.dir/src/queue.cpp.o.d"
+  "/home/alina/Рабочий стол/lab4-obrpo/src/stack.cpp" "CMakeFiles/myProject.dir/src/stack.cpp.o" "gcc" "CMakeFiles/myProject.dir/src/stack.cpp.o.d"
   "" "myProject" "gcc" "CMakeFiles/myProject.dir/link.d"
   )
 

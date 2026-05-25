@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = 
+CXX_INCLUDES = -I"/home/alina/Рабочий стол/lab4-obrpo/include"
 
 CXX_FLAGS = --coverage -g -O0 -g -std=gnu++17
 

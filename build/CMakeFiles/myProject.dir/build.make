@@ -72,76 +72,76 @@ include CMakeFiles/myProject.dir/flags.make
 CMakeFiles/myProject.dir/codegen:
 .PHONY : CMakeFiles/myProject.dir/codegen
 
-CMakeFiles/myProject.dir/main.cpp.o: CMakeFiles/myProject.dir/flags.make
-CMakeFiles/myProject.dir/main.cpp.o: /home/alina/Рабочий\ стол/lab4-obrpo/main.cpp
-CMakeFiles/myProject.dir/main.cpp.o: CMakeFiles/myProject.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/myProject.dir/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/myProject.dir/main.cpp.o -MF CMakeFiles/myProject.dir/main.cpp.o.d -o CMakeFiles/myProject.dir/main.cpp.o -c "/home/alina/Рабочий стол/lab4-obrpo/main.cpp"
+CMakeFiles/myProject.dir/src/main.cpp.o: CMakeFiles/myProject.dir/flags.make
+CMakeFiles/myProject.dir/src/main.cpp.o: /home/alina/Рабочий\ стол/lab4-obrpo/src/main.cpp
+CMakeFiles/myProject.dir/src/main.cpp.o: CMakeFiles/myProject.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/myProject.dir/src/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/myProject.dir/src/main.cpp.o -MF CMakeFiles/myProject.dir/src/main.cpp.o.d -o CMakeFiles/myProject.dir/src/main.cpp.o -c "/home/alina/Рабочий стол/lab4-obrpo/src/main.cpp"
 
-CMakeFiles/myProject.dir/main.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/myProject.dir/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/alina/Рабочий стол/lab4-obrpo/main.cpp" > CMakeFiles/myProject.dir/main.cpp.i
+CMakeFiles/myProject.dir/src/main.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/myProject.dir/src/main.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/alina/Рабочий стол/lab4-obrpo/src/main.cpp" > CMakeFiles/myProject.dir/src/main.cpp.i
 
-CMakeFiles/myProject.dir/main.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/myProject.dir/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/alina/Рабочий стол/lab4-obrpo/main.cpp" -o CMakeFiles/myProject.dir/main.cpp.s
+CMakeFiles/myProject.dir/src/main.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/myProject.dir/src/main.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/alina/Рабочий стол/lab4-obrpo/src/main.cpp" -o CMakeFiles/myProject.dir/src/main.cpp.s
 
-CMakeFiles/myProject.dir/stack.cpp.o: CMakeFiles/myProject.dir/flags.make
-CMakeFiles/myProject.dir/stack.cpp.o: /home/alina/Рабочий\ стол/lab4-obrpo/stack.cpp
-CMakeFiles/myProject.dir/stack.cpp.o: CMakeFiles/myProject.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/myProject.dir/stack.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/myProject.dir/stack.cpp.o -MF CMakeFiles/myProject.dir/stack.cpp.o.d -o CMakeFiles/myProject.dir/stack.cpp.o -c "/home/alina/Рабочий стол/lab4-obrpo/stack.cpp"
+CMakeFiles/myProject.dir/src/stack.cpp.o: CMakeFiles/myProject.dir/flags.make
+CMakeFiles/myProject.dir/src/stack.cpp.o: /home/alina/Рабочий\ стол/lab4-obrpo/src/stack.cpp
+CMakeFiles/myProject.dir/src/stack.cpp.o: CMakeFiles/myProject.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/myProject.dir/src/stack.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/myProject.dir/src/stack.cpp.o -MF CMakeFiles/myProject.dir/src/stack.cpp.o.d -o CMakeFiles/myProject.dir/src/stack.cpp.o -c "/home/alina/Рабочий стол/lab4-obrpo/src/stack.cpp"
 
-CMakeFiles/myProject.dir/stack.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/myProject.dir/stack.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/alina/Рабочий стол/lab4-obrpo/stack.cpp" > CMakeFiles/myProject.dir/stack.cpp.i
+CMakeFiles/myProject.dir/src/stack.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/myProject.dir/src/stack.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/alina/Рабочий стол/lab4-obrpo/src/stack.cpp" > CMakeFiles/myProject.dir/src/stack.cpp.i
 
-CMakeFiles/myProject.dir/stack.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/myProject.dir/stack.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/alina/Рабочий стол/lab4-obrpo/stack.cpp" -o CMakeFiles/myProject.dir/stack.cpp.s
+CMakeFiles/myProject.dir/src/stack.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/myProject.dir/src/stack.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/alina/Рабочий стол/lab4-obrpo/src/stack.cpp" -o CMakeFiles/myProject.dir/src/stack.cpp.s
 
-CMakeFiles/myProject.dir/queue.cpp.o: CMakeFiles/myProject.dir/flags.make
-CMakeFiles/myProject.dir/queue.cpp.o: /home/alina/Рабочий\ стол/lab4-obrpo/queue.cpp
-CMakeFiles/myProject.dir/queue.cpp.o: CMakeFiles/myProject.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/myProject.dir/queue.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/myProject.dir/queue.cpp.o -MF CMakeFiles/myProject.dir/queue.cpp.o.d -o CMakeFiles/myProject.dir/queue.cpp.o -c "/home/alina/Рабочий стол/lab4-obrpo/queue.cpp"
+CMakeFiles/myProject.dir/src/queue.cpp.o: CMakeFiles/myProject.dir/flags.make
+CMakeFiles/myProject.dir/src/queue.cpp.o: /home/alina/Рабочий\ стол/lab4-obrpo/src/queue.cpp
+CMakeFiles/myProject.dir/src/queue.cpp.o: CMakeFiles/myProject.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/myProject.dir/src/queue.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/myProject.dir/src/queue.cpp.o -MF CMakeFiles/myProject.dir/src/queue.cpp.o.d -o CMakeFiles/myProject.dir/src/queue.cpp.o -c "/home/alina/Рабочий стол/lab4-obrpo/src/queue.cpp"
 
-CMakeFiles/myProject.dir/queue.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/myProject.dir/queue.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/alina/Рабочий стол/lab4-obrpo/queue.cpp" > CMakeFiles/myProject.dir/queue.cpp.i
+CMakeFiles/myProject.dir/src/queue.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/myProject.dir/src/queue.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/alina/Рабочий стол/lab4-obrpo/src/queue.cpp" > CMakeFiles/myProject.dir/src/queue.cpp.i
 
-CMakeFiles/myProject.dir/queue.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/myProject.dir/queue.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/alina/Рабочий стол/lab4-obrpo/queue.cpp" -o CMakeFiles/myProject.dir/queue.cpp.s
+CMakeFiles/myProject.dir/src/queue.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/myProject.dir/src/queue.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/alina/Рабочий стол/lab4-obrpo/src/queue.cpp" -o CMakeFiles/myProject.dir/src/queue.cpp.s
 
-CMakeFiles/myProject.dir/binaryTree.cpp.o: CMakeFiles/myProject.dir/flags.make
-CMakeFiles/myProject.dir/binaryTree.cpp.o: /home/alina/Рабочий\ стол/lab4-obrpo/binaryTree.cpp
-CMakeFiles/myProject.dir/binaryTree.cpp.o: CMakeFiles/myProject.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/myProject.dir/binaryTree.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/myProject.dir/binaryTree.cpp.o -MF CMakeFiles/myProject.dir/binaryTree.cpp.o.d -o CMakeFiles/myProject.dir/binaryTree.cpp.o -c "/home/alina/Рабочий стол/lab4-obrpo/binaryTree.cpp"
+CMakeFiles/myProject.dir/src/binaryTree.cpp.o: CMakeFiles/myProject.dir/flags.make
+CMakeFiles/myProject.dir/src/binaryTree.cpp.o: /home/alina/Рабочий\ стол/lab4-obrpo/src/binaryTree.cpp
+CMakeFiles/myProject.dir/src/binaryTree.cpp.o: CMakeFiles/myProject.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/myProject.dir/src/binaryTree.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/myProject.dir/src/binaryTree.cpp.o -MF CMakeFiles/myProject.dir/src/binaryTree.cpp.o.d -o CMakeFiles/myProject.dir/src/binaryTree.cpp.o -c "/home/alina/Рабочий стол/lab4-obrpo/src/binaryTree.cpp"
 
-CMakeFiles/myProject.dir/binaryTree.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/myProject.dir/binaryTree.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/alina/Рабочий стол/lab4-obrpo/binaryTree.cpp" > CMakeFiles/myProject.dir/binaryTree.cpp.i
+CMakeFiles/myProject.dir/src/binaryTree.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/myProject.dir/src/binaryTree.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/alina/Рабочий стол/lab4-obrpo/src/binaryTree.cpp" > CMakeFiles/myProject.dir/src/binaryTree.cpp.i
 
-CMakeFiles/myProject.dir/binaryTree.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/myProject.dir/binaryTree.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/alina/Рабочий стол/lab4-obrpo/binaryTree.cpp" -o CMakeFiles/myProject.dir/binaryTree.cpp.s
+CMakeFiles/myProject.dir/src/binaryTree.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/myProject.dir/src/binaryTree.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/alina/Рабочий стол/lab4-obrpo/src/binaryTree.cpp" -o CMakeFiles/myProject.dir/src/binaryTree.cpp.s
 
 # Object files for target myProject
 myProject_OBJECTS = \
-"CMakeFiles/myProject.dir/main.cpp.o" \
-"CMakeFiles/myProject.dir/stack.cpp.o" \
-"CMakeFiles/myProject.dir/queue.cpp.o" \
-"CMakeFiles/myProject.dir/binaryTree.cpp.o"
+"CMakeFiles/myProject.dir/src/main.cpp.o" \
+"CMakeFiles/myProject.dir/src/stack.cpp.o" \
+"CMakeFiles/myProject.dir/src/queue.cpp.o" \
+"CMakeFiles/myProject.dir/src/binaryTree.cpp.o"
 
 # External object files for target myProject
 myProject_EXTERNAL_OBJECTS =
 
-myProject: CMakeFiles/myProject.dir/main.cpp.o
-myProject: CMakeFiles/myProject.dir/stack.cpp.o
-myProject: CMakeFiles/myProject.dir/queue.cpp.o
-myProject: CMakeFiles/myProject.dir/binaryTree.cpp.o
+myProject: CMakeFiles/myProject.dir/src/main.cpp.o
+myProject: CMakeFiles/myProject.dir/src/stack.cpp.o
+myProject: CMakeFiles/myProject.dir/src/queue.cpp.o
+myProject: CMakeFiles/myProject.dir/src/binaryTree.cpp.o
 myProject: CMakeFiles/myProject.dir/build.make
 myProject: CMakeFiles/myProject.dir/compiler_depend.ts
 myProject: CMakeFiles/myProject.dir/link.txt

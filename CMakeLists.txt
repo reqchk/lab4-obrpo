@@ -7,18 +7,22 @@ enable_testing()
 find_package(Boost REQUIRED COMPONENTS unit_test_framework)
 
 add_executable(myProject 
-    main.cpp 
-    stack.cpp 
-    queue.cpp 
-    binaryTree.cpp
+    src/main.cpp 
+    src/stack.cpp 
+    src/queue.cpp 
+    src/binaryTree.cpp
 )
 
+target_include_directories(myProject PRIVATE include)
+
 add_executable(tests 
-    tests.cpp 
-    stack.cpp 
-    queue.cpp 
-    binaryTree.cpp
+    src/tests.cpp 
+    src/stack.cpp 
+    src/queue.cpp 
+    src/binaryTree.cpp
 )
+
+target_include_directories(tests PRIVATE include)
 
 target_link_libraries(tests Boost::unit_test_framework)
 

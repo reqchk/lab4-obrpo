@@ -72,76 +72,76 @@ include CMakeFiles/tests.dir/flags.make
 CMakeFiles/tests.dir/codegen:
 .PHONY : CMakeFiles/tests.dir/codegen
 
-CMakeFiles/tests.dir/tests.cpp.o: CMakeFiles/tests.dir/flags.make
-CMakeFiles/tests.dir/tests.cpp.o: /home/alina/Рабочий\ стол/lab4-obrpo/tests.cpp
-CMakeFiles/tests.dir/tests.cpp.o: CMakeFiles/tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/tests.dir/tests.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tests.dir/tests.cpp.o -MF CMakeFiles/tests.dir/tests.cpp.o.d -o CMakeFiles/tests.dir/tests.cpp.o -c "/home/alina/Рабочий стол/lab4-obrpo/tests.cpp"
+CMakeFiles/tests.dir/src/tests.cpp.o: CMakeFiles/tests.dir/flags.make
+CMakeFiles/tests.dir/src/tests.cpp.o: /home/alina/Рабочий\ стол/lab4-obrpo/src/tests.cpp
+CMakeFiles/tests.dir/src/tests.cpp.o: CMakeFiles/tests.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/tests.dir/src/tests.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tests.dir/src/tests.cpp.o -MF CMakeFiles/tests.dir/src/tests.cpp.o.d -o CMakeFiles/tests.dir/src/tests.cpp.o -c "/home/alina/Рабочий стол/lab4-obrpo/src/tests.cpp"
 
-CMakeFiles/tests.dir/tests.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/tests.dir/tests.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/alina/Рабочий стол/lab4-obrpo/tests.cpp" > CMakeFiles/tests.dir/tests.cpp.i
+CMakeFiles/tests.dir/src/tests.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/tests.dir/src/tests.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/alina/Рабочий стол/lab4-obrpo/src/tests.cpp" > CMakeFiles/tests.dir/src/tests.cpp.i
 
-CMakeFiles/tests.dir/tests.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/tests.dir/tests.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/alina/Рабочий стол/lab4-obrpo/tests.cpp" -o CMakeFiles/tests.dir/tests.cpp.s
+CMakeFiles/tests.dir/src/tests.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/tests.dir/src/tests.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/alina/Рабочий стол/lab4-obrpo/src/tests.cpp" -o CMakeFiles/tests.dir/src/tests.cpp.s
 
-CMakeFiles/tests.dir/stack.cpp.o: CMakeFiles/tests.dir/flags.make
-CMakeFiles/tests.dir/stack.cpp.o: /home/alina/Рабочий\ стол/lab4-obrpo/stack.cpp
-CMakeFiles/tests.dir/stack.cpp.o: CMakeFiles/tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/tests.dir/stack.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tests.dir/stack.cpp.o -MF CMakeFiles/tests.dir/stack.cpp.o.d -o CMakeFiles/tests.dir/stack.cpp.o -c "/home/alina/Рабочий стол/lab4-obrpo/stack.cpp"
+CMakeFiles/tests.dir/src/stack.cpp.o: CMakeFiles/tests.dir/flags.make
+CMakeFiles/tests.dir/src/stack.cpp.o: /home/alina/Рабочий\ стол/lab4-obrpo/src/stack.cpp
+CMakeFiles/tests.dir/src/stack.cpp.o: CMakeFiles/tests.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/tests.dir/src/stack.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tests.dir/src/stack.cpp.o -MF CMakeFiles/tests.dir/src/stack.cpp.o.d -o CMakeFiles/tests.dir/src/stack.cpp.o -c "/home/alina/Рабочий стол/lab4-obrpo/src/stack.cpp"
 
-CMakeFiles/tests.dir/stack.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/tests.dir/stack.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/alina/Рабочий стол/lab4-obrpo/stack.cpp" > CMakeFiles/tests.dir/stack.cpp.i
+CMakeFiles/tests.dir/src/stack.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/tests.dir/src/stack.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/alina/Рабочий стол/lab4-obrpo/src/stack.cpp" > CMakeFiles/tests.dir/src/stack.cpp.i
 
-CMakeFiles/tests.dir/stack.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/tests.dir/stack.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/alina/Рабочий стол/lab4-obrpo/stack.cpp" -o CMakeFiles/tests.dir/stack.cpp.s
+CMakeFiles/tests.dir/src/stack.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/tests.dir/src/stack.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/alina/Рабочий стол/lab4-obrpo/src/stack.cpp" -o CMakeFiles/tests.dir/src/stack.cpp.s
 
-CMakeFiles/tests.dir/queue.cpp.o: CMakeFiles/tests.dir/flags.make
-CMakeFiles/tests.dir/queue.cpp.o: /home/alina/Рабочий\ стол/lab4-obrpo/queue.cpp
-CMakeFiles/tests.dir/queue.cpp.o: CMakeFiles/tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/tests.dir/queue.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tests.dir/queue.cpp.o -MF CMakeFiles/tests.dir/queue.cpp.o.d -o CMakeFiles/tests.dir/queue.cpp.o -c "/home/alina/Рабочий стол/lab4-obrpo/queue.cpp"
+CMakeFiles/tests.dir/src/queue.cpp.o: CMakeFiles/tests.dir/flags.make
+CMakeFiles/tests.dir/src/queue.cpp.o: /home/alina/Рабочий\ стол/lab4-obrpo/src/queue.cpp
+CMakeFiles/tests.dir/src/queue.cpp.o: CMakeFiles/tests.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/tests.dir/src/queue.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tests.dir/src/queue.cpp.o -MF CMakeFiles/tests.dir/src/queue.cpp.o.d -o CMakeFiles/tests.dir/src/queue.cpp.o -c "/home/alina/Рабочий стол/lab4-obrpo/src/queue.cpp"
 
-CMakeFiles/tests.dir/queue.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/tests.dir/queue.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/alina/Рабочий стол/lab4-obrpo/queue.cpp" > CMakeFiles/tests.dir/queue.cpp.i
+CMakeFiles/tests.dir/src/queue.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/tests.dir/src/queue.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/alina/Рабочий стол/lab4-obrpo/src/queue.cpp" > CMakeFiles/tests.dir/src/queue.cpp.i
 
-CMakeFiles/tests.dir/queue.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/tests.dir/queue.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/alina/Рабочий стол/lab4-obrpo/queue.cpp" -o CMakeFiles/tests.dir/queue.cpp.s
+CMakeFiles/tests.dir/src/queue.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/tests.dir/src/queue.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/alina/Рабочий стол/lab4-obrpo/src/queue.cpp" -o CMakeFiles/tests.dir/src/queue.cpp.s
 
-CMakeFiles/tests.dir/binaryTree.cpp.o: CMakeFiles/tests.dir/flags.make
-CMakeFiles/tests.dir/binaryTree.cpp.o: /home/alina/Рабочий\ стол/lab4-obrpo/binaryTree.cpp
-CMakeFiles/tests.dir/binaryTree.cpp.o: CMakeFiles/tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/tests.dir/binaryTree.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tests.dir/binaryTree.cpp.o -MF CMakeFiles/tests.dir/binaryTree.cpp.o.d -o CMakeFiles/tests.dir/binaryTree.cpp.o -c "/home/alina/Рабочий стол/lab4-obrpo/binaryTree.cpp"
+CMakeFiles/tests.dir/src/binaryTree.cpp.o: CMakeFiles/tests.dir/flags.make
+CMakeFiles/tests.dir/src/binaryTree.cpp.o: /home/alina/Рабочий\ стол/lab4-obrpo/src/binaryTree.cpp
+CMakeFiles/tests.dir/src/binaryTree.cpp.o: CMakeFiles/tests.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/tests.dir/src/binaryTree.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tests.dir/src/binaryTree.cpp.o -MF CMakeFiles/tests.dir/src/binaryTree.cpp.o.d -o CMakeFiles/tests.dir/src/binaryTree.cpp.o -c "/home/alina/Рабочий стол/lab4-obrpo/src/binaryTree.cpp"
 
-CMakeFiles/tests.dir/binaryTree.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/tests.dir/binaryTree.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/alina/Рабочий стол/lab4-obrpo/binaryTree.cpp" > CMakeFiles/tests.dir/binaryTree.cpp.i
+CMakeFiles/tests.dir/src/binaryTree.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/tests.dir/src/binaryTree.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/alina/Рабочий стол/lab4-obrpo/src/binaryTree.cpp" > CMakeFiles/tests.dir/src/binaryTree.cpp.i
 
-CMakeFiles/tests.dir/binaryTree.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/tests.dir/binaryTree.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/alina/Рабочий стол/lab4-obrpo/binaryTree.cpp" -o CMakeFiles/tests.dir/binaryTree.cpp.s
+CMakeFiles/tests.dir/src/binaryTree.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/tests.dir/src/binaryTree.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/alina/Рабочий стол/lab4-obrpo/src/binaryTree.cpp" -o CMakeFiles/tests.dir/src/binaryTree.cpp.s
 
 # Object files for target tests
 tests_OBJECTS = \
-"CMakeFiles/tests.dir/tests.cpp.o" \
-"CMakeFiles/tests.dir/stack.cpp.o" \
-"CMakeFiles/tests.dir/queue.cpp.o" \
-"CMakeFiles/tests.dir/binaryTree.cpp.o"
+"CMakeFiles/tests.dir/src/tests.cpp.o" \
+"CMakeFiles/tests.dir/src/stack.cpp.o" \
+"CMakeFiles/tests.dir/src/queue.cpp.o" \
+"CMakeFiles/tests.dir/src/binaryTree.cpp.o"
 
 # External object files for target tests
 tests_EXTERNAL_OBJECTS =
 
-tests: CMakeFiles/tests.dir/tests.cpp.o
-tests: CMakeFiles/tests.dir/stack.cpp.o
-tests: CMakeFiles/tests.dir/queue.cpp.o
-tests: CMakeFiles/tests.dir/binaryTree.cpp.o
+tests: CMakeFiles/tests.dir/src/tests.cpp.o
+tests: CMakeFiles/tests.dir/src/stack.cpp.o
+tests: CMakeFiles/tests.dir/src/queue.cpp.o
+tests: CMakeFiles/tests.dir/src/binaryTree.cpp.o
 tests: CMakeFiles/tests.dir/build.make
 tests: CMakeFiles/tests.dir/compiler_depend.ts
 tests: /usr/lib/libboost_unit_test_framework.so.1.91.0

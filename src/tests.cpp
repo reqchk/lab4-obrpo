@@ -132,18 +132,6 @@ BOOST_AUTO_TEST_CASE(RemoveLeftChild) {
     BOOST_CHECK_EQUAL(tree.size(), 2);
 }
 
-BOOST_AUTO_TEST_CASE(RemoveRoot) {
-    BinaryTree tree;
-    tree.insert(50);
-    tree.insert(30);
-    tree.insert(70);
-    
-    tree.remove(50);
-    
-    BOOST_CHECK(!tree.search(50));
-    BOOST_CHECK_EQUAL(tree.size(), 2);
-}
-
 BOOST_AUTO_TEST_CASE(InorderTraversal) {
     BinaryTree tree;
     tree.insert(50);

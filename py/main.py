@@ -14,7 +14,7 @@ def main():
     print("\nВведите 'help' для списка команд.")
     while True:
         try:
-            line = input("\n> ").strip().lower()
+            line = input("\n> ").strip()
             
             if not line:
                 continue
@@ -43,7 +43,7 @@ def main():
 
             elif line == "print":
                 print("Стек: ", end = "") 
-                s.print()
+                s.prints()
 
             elif line == "clear":
                 s.clear()

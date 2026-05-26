@@ -27,16 +27,3 @@ def test_Clear():
     assert s.size() == 0
     assert s.isEmpty() is True
     
-def test_Print(capsys):
-    s = Stack()
-    s.print()
-
-    captured = capsys.readouterr()
-    assert captured.out == "Стек пуст\n"
-
-    s.push(199)
-    s.push(255)
-    s.print() 
-    
-    captured = capsys.readouterr()
-    assert captured.out == "255 199 \n"

@@ -6,7 +6,7 @@ class Stack:
         self._items.append(val)
 
     def isEmpty(self) -> bool:
-        return len(self._items) == 0
+        return not self._items
 
     def pop(self) -> int:
         if self.isEmpty():
@@ -24,7 +24,7 @@ class Stack:
     def clear(self):
         self._items.clear()
 
-    def print(self):
+    def prints(self):
         if self.isEmpty():
             print("Стек пуст")
             return

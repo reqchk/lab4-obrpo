@@ -2,13 +2,13 @@ from stack import Stack
 
 def showHelp():
     print("\tСписок команд\n"
-         "push <n> - добавить в стек\n"
-         "pop - снять со стека\n"
-         "top - вершина стека\n"
-         "print - вывести стек\n"
-         "clear - очистить стек\n"
-         "help - список команд\n"
-         "exit - выход")
+            "push <n>  добавить в стек\n"
+            "pop       снять со стека\n"
+            "top       вершина стека\n"
+            "print     вывести стек\n"
+            "clear     очистить стек\n"
+            "help      список команд\n"
+            "exit      выход")
 def main():
     s = Stack()
     print("\nВведите 'help' для списка команд.")

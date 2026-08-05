@@ -23,6 +23,7 @@ public:
     int size() const;
     void clearq();
     bool isEmpty() const;
+    void enqueueAt(int index, int val);
 };
 
 #endif

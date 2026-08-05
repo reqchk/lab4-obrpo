@@ -64,12 +64,14 @@ CMAKE_BINARY_DIR = "/home/alina/Рабочий стол/lab4-obrpo/build"
 
 # The main recursive "all" target.
 all: CMakeFiles/myProject.dir/all
-all: CMakeFiles/tests.dir/all
+all: CMakeFiles/gtest_tests.dir/all
+all: CMakeFiles/boost_tests.dir/all
 .PHONY : all
 
 # The main recursive "codegen" target.
 codegen: CMakeFiles/myProject.dir/codegen
-codegen: CMakeFiles/tests.dir/codegen
+codegen: CMakeFiles/gtest_tests.dir/codegen
+codegen: CMakeFiles/boost_tests.dir/codegen
 .PHONY : codegen
 
 # The main recursive "preinstall" target.
@@ -78,7 +80,8 @@ preinstall:
 
 # The main recursive "clean" target.
 clean: CMakeFiles/myProject.dir/clean
-clean: CMakeFiles/tests.dir/clean
+clean: CMakeFiles/gtest_tests.dir/clean
+clean: CMakeFiles/boost_tests.dir/clean
 .PHONY : clean
 
 #=============================================================================
@@ -88,7 +91,7 @@ clean: CMakeFiles/tests.dir/clean
 CMakeFiles/myProject.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=1,2,3,4,5 "Built target myProject"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=11,12,13,14,15 "Built target myProject"
 .PHONY : CMakeFiles/myProject.dir/all
 
 # Build rule for subdir invocation for target.
@@ -105,7 +108,7 @@ myProject: CMakeFiles/myProject.dir/rule
 # codegen rule for target.
 CMakeFiles/myProject.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/myProject.dir/build.make CMakeFiles/myProject.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=1,2,3,4,5 "Finished codegen for target myProject"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=11,12,13,14,15 "Finished codegen for target myProject"
 .PHONY : CMakeFiles/myProject.dir/codegen
 
 # clean rule for target.
@@ -114,36 +117,68 @@ CMakeFiles/myProject.dir/clean:
 .PHONY : CMakeFiles/myProject.dir/clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/tests.dir
+# Target rules for target CMakeFiles/gtest_tests.dir
 
 # All Build rule for target.
-CMakeFiles/tests.dir/all:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=6,7,8,9,10 "Built target tests"
-.PHONY : CMakeFiles/tests.dir/all
+CMakeFiles/gtest_tests.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/gtest_tests.dir/build.make CMakeFiles/gtest_tests.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/gtest_tests.dir/build.make CMakeFiles/gtest_tests.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=6,7,8,9,10 "Built target gtest_tests"
+.PHONY : CMakeFiles/gtest_tests.dir/all
 
 # Build rule for subdir invocation for target.
-CMakeFiles/tests.dir/rule: cmake_check_build_system
+CMakeFiles/gtest_tests.dir/rule: cmake_check_build_system
 	$(CMAKE_COMMAND) -E cmake_progress_start "/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" 5
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/tests.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/gtest_tests.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start "/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" 0
-.PHONY : CMakeFiles/tests.dir/rule
+.PHONY : CMakeFiles/gtest_tests.dir/rule
 
 # Convenience name for target.
-tests: CMakeFiles/tests.dir/rule
-.PHONY : tests
+gtest_tests: CMakeFiles/gtest_tests.dir/rule
+.PHONY : gtest_tests
 
 # codegen rule for target.
-CMakeFiles/tests.dir/codegen:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=6,7,8,9,10 "Finished codegen for target tests"
-.PHONY : CMakeFiles/tests.dir/codegen
+CMakeFiles/gtest_tests.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/gtest_tests.dir/build.make CMakeFiles/gtest_tests.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=6,7,8,9,10 "Finished codegen for target gtest_tests"
+.PHONY : CMakeFiles/gtest_tests.dir/codegen
 
 # clean rule for target.
-CMakeFiles/tests.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/clean
-.PHONY : CMakeFiles/tests.dir/clean
+CMakeFiles/gtest_tests.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/gtest_tests.dir/build.make CMakeFiles/gtest_tests.dir/clean
+.PHONY : CMakeFiles/gtest_tests.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/boost_tests.dir
+
+# All Build rule for target.
+CMakeFiles/boost_tests.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/boost_tests.dir/build.make CMakeFiles/boost_tests.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/boost_tests.dir/build.make CMakeFiles/boost_tests.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=1,2,3,4,5 "Built target boost_tests"
+.PHONY : CMakeFiles/boost_tests.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/boost_tests.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start "/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" 5
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/boost_tests.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start "/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" 0
+.PHONY : CMakeFiles/boost_tests.dir/rule
+
+# Convenience name for target.
+boost_tests: CMakeFiles/boost_tests.dir/rule
+.PHONY : boost_tests
+
+# codegen rule for target.
+CMakeFiles/boost_tests.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/boost_tests.dir/build.make CMakeFiles/boost_tests.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/home/alina/Рабочий стол/lab4-obrpo/build/CMakeFiles" --progress-num=1,2,3,4,5 "Finished codegen for target boost_tests"
+.PHONY : CMakeFiles/boost_tests.dir/codegen
+
+# clean rule for target.
+CMakeFiles/boost_tests.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/boost_tests.dir/build.make CMakeFiles/boost_tests.dir/clean
+.PHONY : CMakeFiles/boost_tests.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

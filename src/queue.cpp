@@ -81,3 +81,34 @@ void Queue::clearq(){
         dequeue();
     }
 }
+
+void Queue::enqueueAt(int index, int val) {
+    if (index < 0 || index > count) {
+        throw "Некорректный индекс";
+    }
+    if (index == 0) {
+        Node* newNode = new Node(val);
+        if (isEmpty()) {
+            head = tail = newNode;
+        } else {
+            newNode->next = head;
+            head = newNode;
+        }
+        count++;
+        return;
+    }
+    if (index == count) {
+        enqueue(val);
+        return;
+    }
+    
+    Node* current = head;
+    for (int i = 0; i < index - 1; i++) {
+        current = current->next;
+    }
+    
+    Node* newNode = new Node(val);
+    newNode->next = current->next;
+    current->next = newNode;
+    count++;
+}

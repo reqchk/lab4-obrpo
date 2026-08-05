@@ -1,0 +1,1 @@
+genhtml coverage_g.info --output-directory coverageg_html

@@ -64,10 +64,29 @@ BOOST_AUTO_TEST_CASE(FrontBack) {
     q.enqueue(12);
     q.enqueue(34);
     q.enqueue(1);
+    
     BOOST_CHECK_EQUAL(q.front(), 12);
     BOOST_CHECK_EQUAL(q.back(), 1);
     q.dequeue();
     BOOST_CHECK_EQUAL(q.front(), 34);
+}
+
+BOOST_AUTO_TEST_CASE(EnqueueAt) {
+    Queue q;
+    q.enqueue(12);
+    q.enqueue(24);
+    q.enqueue(32);
+    
+    q.enqueueAt(0, 5);
+    
+    BOOST_CHECK_EQUAL(q.size(), 4);
+    BOOST_CHECK_EQUAL(q.front(), 5);
+    
+    q.enqueueAt(4, 23);
+    BOOST_CHECK_EQUAL(q.back(), 23);
+
+    q.enqueueAt(2, 46);
+    BOOST_CHECK_EQUAL(q.size(), 6);
 }
 
 BOOST_AUTO_TEST_CASE(Clear) {

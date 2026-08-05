@@ -9,25 +9,26 @@ using namespace std;
 
 void showHelp() {
     cout << "\tСписок команд\n"
-         << "push <n>      добавить в стек\n"
-         << "pop           снять со стека\n"
-         << "top           вершина стека\n"
-         << "prints        вывести стек\n"
-         << "clears        очистить стек\n"
-         << "enqueue <n>   добавить в очередь\n"
-         << "dequeue       извлечь из очереди\n"
-         << "front         первый элемент в очереди\n"
-         << "back          последний элемент в очереди\n"
-         << "printq        вывести очередь\n"
-         << "clearq        очистить очередь\n"
-         << "insert <n>    вставить в дерево\n"
-         << "remove <n>    удалить из дерева\n"
-         << "inorder       обход дерева (отсортированный)\n"
-         << "search <n>    найти в дереве\n"
-         << "printb        вывести дерево\n"
-         << "clearb        очистить дерево\n"
-         << "help          список команд\n"
-         << "exit          выход\n";
+         << "push <n>           добавить в стек\n"
+         << "pop                снять со стека\n"
+         << "top                вершина стека\n"
+         << "prints             вывести стек\n"
+         << "clears             очистить стек\n"
+         << "enqueue <n>        добавить в очередь\n"
+         << "enqueueat <i> <n>  добавить в очередь по индексу\n"
+         << "dequeue            извлечь из очереди\n"
+         << "front              первый элемент в очереди\n"
+         << "back               последний элемент в очереди\n"
+         << "printq             вывести очередь\n"
+         << "clearq             очистить очередь\n"
+         << "insert <n>         вставить в дерево\n"
+         << "remove <n>         удалить из дерева\n"
+         << "inorder            обход дерева (отсортированный)\n"
+         << "search <n>         найти в дереве\n"
+         << "printb             вывести дерево\n"
+         << "clearb             очистить дерево\n"
+         << "help               список команд\n"
+         << "exit               выход\n";
 }
 
 int main() {
@@ -81,7 +82,19 @@ int main() {
             stack.clears();
             cout << "Стек очищен\n";
         }
-
+        else if (cmd == "enqueueat") {
+            int index, val;
+            if (iss >> index >> val) {
+                try {
+                    queue.enqueueAt(index, val);
+                    cout << "Добавлено " << val << " на позицию " << index << "\n";
+                } catch (const char* error) {
+                    cout << error << "\n";
+                }
+            } else {
+                cout << "Ошибка: enqueueat <индекс> <число>\n";
+            }
+        }
         else if (cmd == "enqueue") {
             int val;
             if (iss >> val) {

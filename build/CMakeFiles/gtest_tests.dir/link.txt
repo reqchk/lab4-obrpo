@@ -1,0 +1,1 @@
+/usr/bin/c++ --coverage -g -O0 -g -Wl,--dependency-file=CMakeFiles/gtest_tests.dir/link.d CMakeFiles/gtest_tests.dir/src/gtest_tests.cpp.o CMakeFiles/gtest_tests.dir/src/stack.cpp.o CMakeFiles/gtest_tests.dir/src/queue.cpp.o CMakeFiles/gtest_tests.dir/src/binaryTree.cpp.o -o gtest_tests  /usr/lib/libgtest_main.so.1.17.0 -lpthread /usr/lib/libgtest.so.1.17.0
